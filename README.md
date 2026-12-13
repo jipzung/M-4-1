@@ -24,7 +24,7 @@ https://www.figma.com/proto/AcYYjXMc71FogjORZ7WHtg/%ED%95%98%EB%A3%A8%EC%8A%A4%E
 
 | 용도 | 도구 |
 |---|---|
-| 이미지 생성 및 부분 편집 | Google Gemini (Nano Banana 2), 무료 |
+| 이미지 생성 및 부분 편집 | Google Gemini (Nano Banana 3), 무료 |
 | 글자 후가공, 화면 배치, 프로토타입 | Figma (Starter, 무료) |
 | 기획 정리, 프롬프트 초안 작성, 문서 정리 보조 | Claude (Anthropic) |
 
