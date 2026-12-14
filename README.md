@@ -43,7 +43,6 @@ https://www.figma.com/proto/AcYYjXMc71FogjORZ7WHtg/%ED%95%98%EB%A3%A8%EC%8A%A4%E
 |   |-- 화면1_메인.png
 |   |-- 화면2_목록.png
 |   `-- 화면3_상세.png
-|-- figma/
-|   `-- 화면흐름_Hotspot.png
-`-- 작업과정/              단계별 중간 결과 (작업로그.md 에서 참조)
+`-- figma/
+    `-- 화면흐름_Hotspot.png
 ```
